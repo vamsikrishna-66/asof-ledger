@@ -1,0 +1,5 @@
+{"entity":"shop-1","feature":"orders","event_at":"2026-01-01T08:00Z","available_at":"2026-01-01T08:02Z","value":10}
+{"entity":"shop-1","feature":"orders","event_at":"2026-01-01T08:00Z","available_at":"2026-01-01T09:10Z","value":12}
+{"entity":"shop-1","feature":"orders","event_at":"2026-01-01T09:00Z","available_at":"2026-01-01T09:20Z","value":15}
+{"entity":"shop-1","feature":"promo","event_at":"2026-01-01T08:00Z","available_at":"2026-01-01T08:00Z","value":true}
+{"entity":"shop-1","feature":"promo","event_at":"2026-01-01T09:00Z","available_at":"2026-01-01T09:00Z","value":null}
